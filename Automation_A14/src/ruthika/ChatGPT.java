@@ -11,6 +11,7 @@ public class ChatGPT {
 		driver.manage().window().maximize();
 		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(5));
 		driver.get("https://chatgpt.com/");
+		driver.navigate().back();
 		driver.quit();
 	}
 }
