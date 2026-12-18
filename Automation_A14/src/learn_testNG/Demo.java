@@ -1,23 +1,21 @@
-package learn_testNG;
-
+package learn_testng;
 
 import org.testng.Reporter;
 import org.testng.annotations.Test;
 
-public class Demo {
-	@Test //Test methods--test annotated method
-	public void demoA(){
-		//System.out.println("Hello World");
-		Reporter.log("Hello World");
+public class Demo {// test class
+	@Test // Test methods--test annotated method
+	public void demoA() {
+		Reporter.log("hello world");//It will print only in the report
+//		Reporter.log("hello world",false);
 	}
 	@Test
-	public void demoB(){
-		//System.out.println("Hii World");
-		Reporter.log("Hii World",true);
+	public void demoC() {
+		System.out.println("hi world");//It will print only in the console
 	}
 	@Test
-	public void demoC(){
-		//System.out.println("Bye World");
-		Reporter.log("Bye World");
-		}
+	public void demoB() {
+		Reporter.log("Bye world",true);//it will print both on console & report
+	}
+	
 }
