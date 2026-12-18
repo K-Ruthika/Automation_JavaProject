@@ -1,0 +1,9 @@
+<suite name="Suite">
+<parameter name="username"/>
+<parameter name="pwd"/>
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="learn_data_providers.SaucesDemo"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

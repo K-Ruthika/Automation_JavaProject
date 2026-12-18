@@ -1,0 +1,14 @@
+<suite name="Suite">
+<parameter name="firstName"/>
+<parameter name="lastName"/>
+<parameter name="gender"/>
+<parameter name="phoneNumber"/>
+<parameter name="email"/>
+<parameter name="pwd"/>
+<parameter name="conPwd"/>
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="learn_data_providers.ShoppersStack"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
